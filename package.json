@@ -19,11 +19,11 @@
     "precommit": "npm run -s check && npm run -s build"
   },
   "devDependencies": {
-    "@babel/core": "7.4.4",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.4.4",
-    "eslint": "5.16.0",
-    "ghu": "0.20.0",
-    "jsdom": "15.0.0",
+    "eslint": "10.8.0",
+    "ghu": "0.28.5",
+    "jsdom": "30.0.1",
     "scar": "1.7.0"
   },
   "engines": {
